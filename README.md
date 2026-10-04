@@ -4,7 +4,7 @@ Interactive Design Student.
 Aspiring full stack designer.
 
 **Focus:** Design → Prototype → Build → Ship <br>
-**Tools:** Figma, HTML/CSS, User Testing, Data Analytics
+**Tools:** Figma, HTML/CSS, JavaScript, User Testing, Data Analytics
 
 ## Currently
 - Building my portfolio
