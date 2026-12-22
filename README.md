@@ -9,7 +9,7 @@ Aspiring full stack designer.
 **Skills:** UX/UI design, user testing, data analytics
 
 ## Currently
-- Building my portfolio site
+- Building my portfolio
 - Learning front-end development
 - Preparing to start a B.S. in Human Systems Engineering at Arizona State University
 
