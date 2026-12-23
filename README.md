@@ -11,7 +11,7 @@ Aspiring full stack designer.
 ## Currently
 - Building my portfolio
 - Learning front-end development
-- Preparing to start a B.S. in Human Systems Engineering at Arizona State University
+- Preparing to start a B.S. in Human Systems Engineering at ASU.
 
 ## Latest Projects
 
