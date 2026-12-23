@@ -1,145 +1,93 @@
-@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Nova+Mono&display=swap');
-
+@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Zen+Dots&display=swap");
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 body {
-    font-family: figtree;
-    color: #551478;
-    background: radial-gradient(
-    ellipse at 55%,
-    #D5EC9D,
-    #D5EC9D 5%,
-    #BAD1FF 75%,
-    #BAD1FF 75%);
-    text-align: center;
+  background-color: #A8C8F4;
+  font-family: "Zen Dots", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #573474;
+  text-align: center;
 }
 
-h1 {
-    font-family: NovaMono;
-    color: #A82076;
+.goo-wrap {
+  filter: url(#goo);
+  padding: 2rem 2rem 4rem;
 }
 
-h2 {
-    font-family: figtree;
-    font-weight: 600;
-    color: #A82076;
-    text-align: center;
+.goo-text {
+  margin: 0;
+  font-size: clamp(4rem, 18vw, 10rem);
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -0.04em;
+  color: #B83276;
+  line-height: 1;
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none;
 }
 
-/* content container gradient control */
-
-.page-container {
-    background: linear-gradient(
-        to bottom, 
-        transparent 0%,
-        transparent 50%,
-        white 100%);
-
+.goo-char {
+  display: inline-block;
+  position: relative;
+  animation: drift 2.4s ease-in-out infinite alternate;
 }
 
-/* this is our nav css */
-
-.top-nav {
-    width: 1440px;
-    margin: 0 auto;
-    padding: 1.5em 0;
+.goo-char:nth-child(odd) {
+  animation-direction: alternate-reverse;
 }
 
-.main-nav {
-    display: block;
-    text-decoration: none;
+.goo-char:nth-child(2) {
+  animation-delay: 0.15s;
 }
 
-.top-nav, .main-nav {
-    display: flex;
+.goo-char:nth-child(3) {
+  animation-delay: 0.3s;
 }
 
-.main-nav {
-    margin: 0 auto;
-    padding: 35px 0;
+.goo-char:nth-child(4) {
+  animation-delay: 0.45s;
 }
 
-.main-nav a {
-    display: block;
-    color: #551478;
-    text-decoration: none;
-    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+.goo-char:nth-child(5) {
+  animation-delay: 0.6s;
 }
 
-.main-nav a:hover {
-    color: #A82076;
-    font-weight: bold;
-    font-size: 1.2em;
-    transform: translateY(-1px);
+@keyframes drift {
+  0% {
+    left: -0.18em;
+  }
+  100% {
+    left: 0.18em;
+  }
+}
+.bottom-controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
 }
 
-
-ul {
-    font-weight: 600;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    display: flex;
-    gap: 80px;
+.control {
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #573474;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
-ul li{
-    cursor: pointer;
+.control output {
+  min-width: 2.5ch;
+  color: #573474;
+  font-variant-numeric: tabular-nums;
 }
 
-/*this is our hero section css*/
-
-.hero {
-    position: relative;
-    height: 746px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    overflow: hidden;
-}
-
-.tagline {
-    text-align: center;
-    z-index: 1;
-}
-
-.name {
-    position: absolute;
-    font-family: NovaMono;
-    font-size: 3rem;
-    font-weight: bold;
-    color: #A82076;
-    pointer-events: none;
-    animation: float 4s ease-in-out infinite;
-}
-
-.name1 {
-    top: 20%;
-    left: 25%;
-    animation-delay: 0s;
-}
-
-.name2 {
-    top: 25%;
-    right: 22%;
-    animation-delay: 2s;
-}
-
-.name3 {
-    bottom: 18%;
-    left: 35%;
-    animation-delay: 4s;
-}
-
-@keyframes float {
-    0%, 100% {
-        transform: translateY(0px);
-    }
-    50% {
-        transform: translateY(-20px)
-    }
-}
-
-
-/* this is our oigin story css */
-
-/* this is our projects css */
+input[type=range] {
+  width: min(320px, 60vw);
+  accent-color: #B83276;
+}/*# sourceMappingURL=stylesheet.css.map */

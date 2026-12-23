@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Zen+Dots&display=swap');
+
+// variables
+
+
+$white: #ffffff;
+$body-color: #1A1919;
+$magenta: #B83276;
+$light-pink: #FFBAEA;
+$purple: #573474;
+$periwinkle: #A8C8F4;
+$keylime: #DBF097;
+
+// css
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+    background-color: $periwinkle;
+    font-family: "Zen Dots", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: $purple;
+    text-align: center;
+}
+
+
+// goo wrap
+
+.goo-wrap {
+    filter: url(#goo);
+    padding: 2rem 2rem 4rem;
+}
+
+.goo-text {
+  margin: 0;
+  font-size: clamp(4rem, 18vw, 10rem);
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -0.04em;
+  color: $magenta;
+  line-height: 1;
+  user-select: none;
+}
+
+.goo-char {
+  display: inline-block;
+  position: relative;
+  animation: drift 2.4s ease-in-out infinite alternate;
+}
+
+.goo-char:nth-child(odd) { animation-direction: alternate-reverse; }
+.goo-char:nth-child(2) { animation-delay: 0.15s; }
+.goo-char:nth-child(3) { animation-delay: 0.3s; }
+.goo-char:nth-child(4) { animation-delay: 0.45s; }
+.goo-char:nth-child(5) { animation-delay: 0.6s; }
+
+@keyframes drift {
+  0%   { left: -0.18em; }
+  100% { left:  0.18em; }
+}
+
+.bottom-controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.control {
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: $purple;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.control output {
+  min-width: 2.5ch;
+  color: $purple;
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="range"] {
+  width: min(320px, 60vw);
+  accent-color: $magenta;
+}

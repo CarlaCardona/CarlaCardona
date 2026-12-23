@@ -8,30 +8,42 @@
 </head>
 
 <body>
-<section class="page-container">
-<nav class="top-nav">
-    <ul class="main-nav">
-        <li><a href="#" target="_blank">home</a></li>
-        <li><a href="images/CarlaCardonaMarrero_CV.pdf" download="images/CarlaCardonaMarrero_CV.pdf">download cv</a></li>
-    </ul>
-</nav>
+    <section class="page-container">
+        <br><br> <br><br> <br><br>
+        <section class="hero">
+        <svg width="0" height="0" aria-hidden="true">
+        <filter id="goo" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+        <feColorMatrix in="blur" mode="matrix"
+            values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 20 -7.4" result="goo"/>
+        <feComposite in="SourceGraphic" in2="goo" operator="atop"/>
+        </filter>
+    </svg>
 
-<section class="hero">
-    <h2 class="name name1">Carla</h2>
-    <h2 class="name name2">Cardona</h2>
-    <h2 class="name name3">Marrero</h2>
-    <div class="tagline">
-    <p>✏️ Design → 🎨 Prototype → 💻 Build → 🚀 Ship</p><br>
-    <p>Learning to build what I design, one commit at a time</p><br>
-    <p>Portfolio Loading...</p>
+    <div class="goo-wrap">
+        <h1 class="goo-text">
+            <span class="goo-char">u</span>
+            <span class="goo-char">n</span>
+            <span class="goo-char">d</span>
+            <span class="goo-char">e</span>
+            <span class="goo-char">r</span>
+            <span class="goo-char">construction</span>
+            <span class="goo-char">.</span>
+
+        </h1>
     </div>
+
+        <div class="bottom-controls">
+
+        <label class="control">
+        Goo Level
+        <input type="range" id="goo-level" min="1" max="12" step="0.5" value="1.5">
+        <output id="goo-value">4</output>
+        </label>
+    </div>
+    </section>
 </section>
 
-
-<div class="footer">
-    <br><br>
-</div>
-
-</section>
+<script src="javascript/javascript.js"></script>
 </body>
 </html>
