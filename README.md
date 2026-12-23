@@ -1,7 +1,7 @@
 ## Hi, I'm Carla 🛸⊹ ࣪
 
-Interactive Design student at Valencia College in Orlando, FL.<br>
-Incoming Human Systems Engineering student at Arizona State University (Fall 2027).<br>
+Interactive Design student<br>
+Incoming Human Systems Engineering student at ASU (Fall 2027).<br>
 Aspiring full stack designer.
 
 **Focus:** Design → Prototype → Build → Ship<br>
